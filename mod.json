@@ -1,0 +1,39 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.input-buffer",
+	"name": "Input Buffer",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Remembers a jump tap for a few milliseconds so slightly early presses still count.",
+	"tags": ["gameplay", "cheat"],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"buffer-ms": {
+			"type": "int",
+			"name": "Buffer window (ms)",
+			"description": "How long an early tap is remembered. 4 ms is about one physics step.",
+			"default": 50,
+			"min": 1,
+			"max": 200,
+			"control": {
+				"slider": true
+			}
+		},
+		"allow-normal-mode": {
+			"type": "bool",
+			"name": "Work in normal mode",
+			"description": "Off: only practice mode and editor playtest. On: normal attempts too. Progress and completions still save, and most leaderboards treat this as cheating.",
+			"default": false
+		}
+	}
+}
